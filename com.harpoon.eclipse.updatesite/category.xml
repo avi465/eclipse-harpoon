@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <feature id="com.harpoon.eclipse.feature" version="1.0.0.qualifier">
+      <category name="com.harpoon.eclipse.category.productivity"/>
+   </feature>
+
+   <category-def name="com.harpoon.eclipse.category.productivity" label="Productivity &amp; Navigation">
+      <description>
+         Eclipse Harpoon provides fast, keyboard-first file pinning and slot navigation for the Eclipse IDE.
+      </description>
+   </category-def>
+</site>
