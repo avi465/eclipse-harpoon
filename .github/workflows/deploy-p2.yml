@@ -31,7 +31,7 @@ jobs:
           cache: maven
 
       - name: Build and verify Eclipse Harpoon P2 Update Site
-        run: mvn -B clean verify
+        run: mvn -B -e clean verify
 
       - name: Add Update Site landing page
         run: |
